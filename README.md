@@ -55,6 +55,7 @@
    <details><summary>⭒☆━━━Delusion Sourced FictionKins━━━☆⭒</summary></p>
   <p align="center"> <img src="https://c.tenor.com/uDEv39Pk6ZkAAAAd/tenor.gif" /> </p>
   <p align="center"> <img src="https://media1.tenor.com/m/wjWYatqdiggAAAAC/metal-cardbot-mcb.gif" /> </p>
+      <p align="center"> <img src="https://c.tenor.com/4MhR2_TZPqQAAAAd/tenor.gif" /> </p>
  <p align="center"> <img src="https://c.tenor.com/2JzyFVqfVXEAAAAd/tenor.gif" /> </p>
   <p align="center"> <img src="https://c.tenor.com/3s4kpLzeGhgAAAAd/tenor.gif" /> </p>
       <p align="center"> <img src="https://c.tenor.com/8I6dbnrwYoAAAAAC/tenor.gif" /> </p>
@@ -64,6 +65,6 @@
 <p align="center"> <img src="https://c.tenor.com/rjpuJ4yyk0YAAAAd/tenor.gif" /> </p>
 
 <p align="center"> ⭒☆━━━IRL name list in order━━━☆⭒</p>
-<p align="center">∘ Heatwave《Transformers Rescue Bots》∘ Blue Cop W《Metal Cardbots W》∘ Miguel O'Hara《Across The Spiderverse》∘ IL Capitano《Genshin Impact》∘ Silent Salt Cookie《Cookie Run Kingdom》∘Knight Optimus Prime《Transformers The Last Knight》∘ d3rlord3《Searching For A World That Doesnt Exist》∘ König《Call of Duty: Modern Warfare II》∘ Simon "Ghost" Riley《Call of Duty: Modern Warfare》∘</p>
+<p align="center">∘ Heatwave《Transformers Rescue Bots》∘ Blue Cop W《Metal Cardbots W》∘ Dek《Predator Badlands》∘ Miguel O'Hara《Across The Spiderverse》∘ IL Capitano《Genshin Impact》∘ Silent Salt Cookie《Cookie Run Kingdom》∘Knight Optimus Prime《Transformers The Last Knight》∘ d3rlord3《Searching For A World That Doesnt Exist》∘ König《Call of Duty: Modern Warfare II》∘ Simon "Ghost" Riley《Call of Duty: Modern Warfare》∘</p>
 </details>
 </div>
