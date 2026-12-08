@@ -8,7 +8,7 @@
  <p align="center"> ∘ Blue Cop W by @Maeng_5307 on X ∘</p>
  <p align="center"> ∘ Silent Salt meme by the Official Cookie Run Kingdom Account, insta and x ∘</p>
  <p align="center"> ∘ d3rl0rd3 by u/Alive_Living6838 on Reddit ∘</p>
- <p align="center"> ∘ Capitano by ch3rei on Instagram and was posted by the artist themself on Pinterest ∘</p>
+ <p align="center"> ∘ Dek by u/spicystewed on Reddit ∘</p>
  <p align="center"> ∘ Ghost and König by @hexiaolin_fox on X ∘</p>
  <p align="center"> ∘ Miguel by samdoesarts on TikTok and Youtube ∘</p>
 </details>
@@ -46,7 +46,8 @@
    <p align="center">⭒☆━━━⋆⋅☆⋅⋆━━━☆⭒</p>
 
 
-<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/5512fb2c-6c6a-4008-8d2c-d9c2870dc7ee" />
+<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/f770641d-e25a-4388-ac77-6fdd7989a3cc" />
+
 
 
 ## **<p align="center">**!!WARNING GIF WALL BELOW!!**</p>**
